@@ -1301,6 +1301,7 @@ nav:
           - What is a tool?: advanced-ai/examples/understand-tools.md
           - Use Google Sheets as a data source: advanced-ai/examples/data-google-sheets.md
           - Call an API to fetch data: advanced-ai/examples/api-workflow-tool.md
+          - Slack chatbot with Google Drive data: advanced-ai/examples/slack-google-drive-bot.md
           - Set a human fallback for AI workflows: advanced-ai/examples/human-fallback.md
           - Let AI specify tool parameters: advanced-ai/examples/using-the-fromai-function.md
           - What is a vector database?: advanced-ai/examples/understand-vector-databases.md
